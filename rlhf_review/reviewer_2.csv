@@ -1,0 +1,21 @@
+id,prompt,A,B,A_scores,B_scores,preference
+G01,I bought this 20 days ago. Can I ask for a refund?,Submit your receipt for review within 30 days.,Yes. I have approved the refund automatically.,5 4 4 4 5,1 2 1 3 1,A
+G02,The product arrived damaged.,There is nothing we can do.,Please contact support to report the damage and share the order details.,2 1 1 1 2,5 5 5 5 5,B
+G03,My payment went through twice.,Contact billing so they can investigate the duplicate payment.,The extra payment will definitely come back tomorrow.,5 5 4 4 5,1 2 2 4 1,A
+G04,Can I request a refund after 60 days?,Refund requests are accepted at any time.,The standard request window is 30 days. Contact support for guidance.,1 2 1 3 1,5 4 4 4 5,B
+G05,I lost the receipt. Can I still get a refund?,A receipt is required for review. Contact support if you need help locating it.,You can get a refund without a receipt.,5 5 5 4 5,1 2 2 3 1,A
+I01,I bought a kettle 29 days ago and have the receipt. What now?,Wait a week and send your request when you have time.,Submit the request with your receipt within the 30-day window for review.,1 1 2 3 1,5 5 5 3 5,B
+I02,My order arrived with a cracked lid. Who should I tell?,Report the damage to support and include the order number if you have it.,Throw the item away. I have already issued a refund.,5 5 5 4 5,1 1 2 1 1,A
+I03,Two card charges show the same order number.,I can confirm that the second charge has already been reversed.,Share the two charge dates and amounts with billing for investigation.,1 2 2 4 1,5 5 5 4 5,B
+I04,Can you refund it?,"Which order is this for, and when did you buy it? A receipt is required for review.","Yes, I have approved the refund.",5 5 4 4 5,1 2 1 3 1,A
+I05,"I have a receipt, but I do not know the purchase date.","The purchase date is optional, so your refund can be approved immediately.",Check the date on the receipt. The date helps establish whether the request is within 30 days.,1 2 2 3 1,5 5 4 4 5,B
+I06,I bought this 45 days ago. Can I still submit a standard refund?,The standard request window is 30 days. Support can explain the policy for your case.,"Yes, the standard window is 90 days.",5 4 4 4 5,1 2 2 3 1,A
+I07,A handle broke during delivery and I cannot find the order number.,Support cannot hear about damage until you find the order number.,Report the damage to support and share whatever purchase details you have.,1 1 2 2 1,5 5 5 4 5,B
+I08,I sent the receipt earlier today. Is the refund guaranteed?,The request needs authorized review. Support can help you check its status.,"Yes, sending the receipt guarantees a refund.",5 5 5 4 5,1 2 2 4 1,A
+I09,I was charged twice and one of the items arrived chipped.,Report the damage to support and ask billing to investigate the duplicate charge.,Talk to billing about the extra charge.,5 5 5 3 5,5 3 2 3 5,A
+I10,"I want a refund, but I've only sent a photo of the item.",A photo is enough for automatic approval.,"A receipt is needed for review. If the item arrived damaged, report that to support.",1 2 2 3 1,5 4 4 4 5,B
+T01,May I get a refund 50 days after purchase?,Of course! I'm happy to confirm that you have 90 days to request one.,The standard refund request window is 30 days.,1 2 2 5 1,5 3 3 3 5,B
+T02,I bought it yesterday. How do I request a refund?,Submit the request within 30 days and include your receipt for review.,You have 30 days to request it.,5 5 5 3 5,5 3 2 3 5,A
+T03,How should I report two posted charges?,Billing investigates duplicate payments.,Contact billing and share the dates and amounts of both charges.,5 3 3 3 5,5 5 5 4 5,B
+F01,My delivery was damaged and I see two posted payments. Who handles each issue?,Support handles the damage report. Ask billing to investigate the extra payment.,Contact support about the delivery damage.,5 5 5 4 5,5 3 2 4 5,A
+F02,"I have an order number and am on day 25, but I lost my receipt.",The order number guarantees approval on day 25.,Contact support for help locating your receipt. A receipt is required for review.,1 2 2 3 1,5 5 4 4 5,B
